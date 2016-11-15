@@ -17,7 +17,7 @@ Welcome to the s40523233_hw wiki!
 
 # Week2
 
-[編輯hithub wiki](https://help.github.com/articles/what-is-github-pages/)
+[關於什麼是hithub page](https://help.github.com/articles/what-is-github-pages/)
 
 github page (關於github page的限制)
 
