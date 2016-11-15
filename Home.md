@@ -2,7 +2,7 @@ Welcome to the s40523233_hw wiki!
 
 # Week1
 
-## 創造力:
+ 創造力為下列三項:
 
 1.自學能力(獨立學習的能力)
 
@@ -10,27 +10,14 @@ Welcome to the s40523233_hw wiki!
 
 3.想像力
 
-團隊
 
-學習與同學協同完成事務
+團隊:學習與同學協同完成事務
 
-效率
-
-學習更精簡的學習方式
+效率:學習更精簡的學習方式
 
 # Week2
 
 [編輯hithub wiki](https://help.github.com/articles/what-is-github-pages/)
-
-標題
-
-標題
-
-標題
-
-標題
-
-標題
 
 github page (關於github page的限制)
 
@@ -64,7 +51,7 @@ C:\mde\ana2016fal\data\apps
 
 近端可攜環境下才能使用git指令
 
-git clone (克隆倉儲)
+git clone (將遠端倉儲抓來近端)
 
 git beanch (所在分支)
 
